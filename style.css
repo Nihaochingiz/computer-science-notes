@@ -502,3 +502,100 @@ body {
 #searchInput {
     transition: all 0.2s ease;
 }
+/* Системная аналитика */
+.markdown-body.course-note {
+    max-width: 860px;
+    margin-inline: auto;
+    line-height: 1.7;
+}
+
+.course-chapter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 10px 0;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #d8e2eb;
+    color: #43586b;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.markdown-body .course-exercise {
+    margin: 32px 0;
+    padding: 18px clamp(14px, 3vw, 26px);
+    border: 1px solid #b9dbe0;
+    border-inline-start: 4px solid #14818a;
+    border-radius: 8px;
+    background: #f0f9f9;
+}
+
+.markdown-body .course-exercise h2 {
+    margin-top: 0;
+    color: #155761;
+    border-bottom: 0;
+}
+
+.course-exercise > :last-child {
+    margin-bottom: 0;
+}
+
+.course-table,
+.note-diagram {
+    overflow-x: auto;
+}
+
+.markdown-body .course-table {
+    margin: 18px 0;
+}
+
+.markdown-body .course-table table {
+    margin: 0;
+}
+
+.note-diagram {
+    margin: 24px 0;
+    padding: 14px;
+    border: 1px solid #d8e2eb;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.note-diagram svg {
+    display: block;
+    margin-inline: auto;
+    width: auto;
+    height: auto;
+    min-width: min(460px, 100%);
+}
+
+.course-chapter-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 12px;
+    margin-top: 36px;
+}
+
+.markdown-body .course-chapter-nav a {
+    display: block;
+    padding: 12px 16px;
+    border: 1px solid #d8e2eb;
+    border-radius: 8px;
+    color: #12466b;
+    font-weight: 600;
+}
+
+.markdown-body .course-chapter-nav a:hover,
+.markdown-body .course-chapter-nav a:focus-visible {
+    border-color: #3a7498;
+    background: #f2f8fc;
+}
+
+.course-chapter-nav span {
+    display: block;
+    color: #43586b;
+    font-size: 0.8rem;
+    font-weight: 400;
+}

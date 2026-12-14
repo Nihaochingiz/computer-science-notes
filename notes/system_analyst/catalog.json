@@ -1,0 +1,266 @@
+[
+  {
+    "id": "system-analyst-01-rest-api",
+    "title": "01. REST API",
+    "file": "01-rest-api.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-02-graphql",
+    "title": "02. GraphQL",
+    "file": "02-graphql.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-03-grpc",
+    "title": "03. gRPC",
+    "file": "03-grpc.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-04-json-rpc-xml-rpc",
+    "title": "04. JSON-RPC и XML-RPC",
+    "file": "04-json-rpc-xml-rpc.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-05-sql",
+    "title": "05. Основы SQL",
+    "file": "05-sql.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-06-relational-databases",
+    "title": "06. Реляционные базы данных",
+    "file": "06-relational-databases.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-07-nosql-databases",
+    "title": "07. NoSQL-базы данных",
+    "file": "07-nosql-databases.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-08-er-diagrams",
+    "title": "08. ER-диаграммы",
+    "file": "08-er-diagrams.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-09-monolith-and-microservices",
+    "title": "09. Монолит и микросервисы",
+    "file": "09-monolith-and-microservices.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-10-event-driven-architecture",
+    "title": "10. Событийная архитектура (Event-driven architecture)",
+    "file": "10-event-driven-architecture.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-11-layered-architecture",
+    "title": "11. Слоистая архитектура (Layered architecture)",
+    "file": "11-layered-architecture.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-12-c4-model",
+    "title": "12. C4 Model",
+    "file": "12-c4-model.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-13-uml",
+    "title": "13. UML",
+    "file": "13-uml.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-14-bpmn",
+    "title": "14. BPMN",
+    "file": "14-bpmn.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-15-plantuml",
+    "title": "15. PlantUML",
+    "file": "15-plantuml.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-16-diagram-tools",
+    "title": "16. Draw.io, Lucidchart и StarUML",
+    "file": "16-diagram-tools.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-17-http-https-tcp-ip",
+    "title": "17. HTTP, HTTPS, TCP и IP",
+    "file": "17-http-https-tcp-ip.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-18-api-styles-and-protocols",
+    "title": "18. REST, SOAP, gRPC и GraphQL",
+    "file": "18-api-styles-and-protocols.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-19-message-brokers",
+    "title": "19. Kafka, RabbitMQ и ActiveMQ",
+    "file": "19-message-brokers.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-20-webhooks-websockets",
+    "title": "20. Webhooks и WebSockets",
+    "file": "20-webhooks-websockets.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst",
+    "title": "00. Оглавление справочника",
+    "file": "README.md",
+    "path": "notes/system_analyst/",
+    "category": "Системная аналитика · справочник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-01-discovery",
+    "title": "01. Роль системного аналитика и исследование задачи",
+    "file": "01-discovery.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-02-requirements",
+    "title": "02. Требования и критерии приёмки",
+    "file": "02-requirements.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-03-processes",
+    "title": "03. Бизнес-процессы и состояния",
+    "file": "03-processes.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-04-data-model",
+    "title": "04. Модель данных и бизнес-ограничения",
+    "file": "04-data-model.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-05-sql-lab",
+    "title": "05. Практикум по SQL",
+    "file": "05-sql-lab.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-06-api",
+    "title": "06. Как описать HTTP API",
+    "file": "06-api.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-07-architecture",
+    "title": "07. Архитектура и диаграммы",
+    "file": "07-architecture.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-08-integrations",
+    "title": "08. Интеграции, события и сбои",
+    "file": "08-integrations.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-09-validation",
+    "title": "09. Проверка, согласование и изменения",
+    "file": "09-validation.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-10-capstone",
+    "title": "10. Итоговый проект — резервирование товара",
+    "file": "10-capstone.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook-11-answers",
+    "title": "11. Разборы практических заданий",
+    "file": "11-answers.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  },
+  {
+    "id": "system-analyst-textbook",
+    "title": "00. Оглавление учебника",
+    "file": "README.md",
+    "path": "notes/system_analyst/textbook/",
+    "category": "Системная аналитика · учебник",
+    "categoryIcon": "📚"
+  }
+]

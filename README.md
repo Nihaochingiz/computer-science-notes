@@ -5,3 +5,8 @@
 ##  Сайт
 
 [Тык](https://nihaochingiz.github.io/computer-science-notes/)
+
+## Системная аналитика
+
+- [Учебник с примерами и заданиями](notes/system_analyst/textbook/README.md)
+- [Справочник по технологиям и диаграммам](notes/system_analyst/README.md)
