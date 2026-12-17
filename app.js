@@ -4,7 +4,7 @@ const CATEGORIES = [
   { name: "Основные заметки", path: "notes/", icon: "📘" },
   { name: "JavaScript", path: "js/", icon: "⚡" },
   { name: "Системная аналитика · справочник", path: "notes/system_analyst/", icon: "📚", idPrefix: "system-analyst-extra" },
-  { name: "Системная аналитика · конспекты", path: "notes/system_analyst/notes/", icon: "📝", idPrefix: "system-analyst-notes" },
+  { name: "Системная аналитика - конспект", path: "notes/system_analyst/notes/", icon: "📝", idPrefix: "system-analyst-notes" },
 ];
 
 let allNotes = [];
