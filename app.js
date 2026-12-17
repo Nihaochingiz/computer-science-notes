@@ -3,6 +3,8 @@ const GITHUB_REPO = "Nihaochingiz/computer-science-notes";
 const CATEGORIES = [
   { name: "Основные заметки", path: "notes/", icon: "📘" },
   { name: "JavaScript", path: "js/", icon: "⚡" },
+  { name: "Системная аналитика · справочник", path: "notes/system_analyst/", icon: "📚", idPrefix: "system-analyst-extra" },
+  { name: "Системная аналитика · конспекты", path: "notes/system_analyst/notes/", icon: "📝", idPrefix: "system-analyst-notes" },
 ];
 
 let allNotes = [];
@@ -25,32 +27,30 @@ document.addEventListener("DOMContentLoaded", async () => {
 async function loadNotesList() {
   allNotes = [];
 
-  for (const category of CATEGORIES) {
+  const discovered = await Promise.all(CATEGORIES.map(async (category) => {
     try {
       const response = await fetch(
         `https://api.github.com/repos/${GITHUB_REPO}/contents/${category.path}`,
+        { cache: "no-cache" },
       );
 
       if (!response.ok) {
         console.warn(`Failed to load ${category.path}: ${response.status}`);
-        continue;
+        return [];
       }
 
       const files = await response.json();
 
-      const categoryNotes = files
+      return files
         .filter(
-          (file) => file.name.endsWith(".md") && file.name !== "README.md",
+          (file) => file.type === "file" && /\.md$/i.test(file.name)
+            && file.name.toLowerCase() !== "readme.md",
         )
         .map((file) => {
-          let id = file.name
-            .replace(".md", "")
-            .toLowerCase()
-            .replace(/[^а-яa-z0-9]/g, "-")
-            .replace(/-+/g, "-")
-            .replace(/^-|-$/g, "");
-
-          const title = file.name.replace(".md", "");
+          const title = file.name.slice(0, -3);
+          const id = category.idPrefix
+            ? `${category.idPrefix}-${encodeURIComponent(file.name)}`
+            : title.toLowerCase().replace(/[^а-яa-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
           return {
             id: id,
@@ -62,11 +62,11 @@ async function loadNotesList() {
           };
         });
 
-      allNotes.push(...categoryNotes);
     } catch (error) {
       console.error(`Error loading ${category.path}:`, error);
+      return [];
     }
-  }
+  }));
 
   try {
     const response = await fetch(COURSE_CATALOG);
@@ -75,6 +75,9 @@ async function loadNotesList() {
   } catch (error) {
     console.error("Не удалось загрузить каталог системной аналитики:", error);
   }
+
+  const catalogPaths = new Set(allNotes.map((note) => note.path + note.file));
+  allNotes.push(...discovered.flat().filter((note) => !catalogPaths.has(note.path + note.file)));
 
   // Сортируем сначала по категории, потом по названию
   allNotes.sort((a, b) => {
