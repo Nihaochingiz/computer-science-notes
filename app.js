@@ -90,7 +90,10 @@ async function loadNotesList() {
   console.log(`Found ${allNotes.length} notes:`, allNotes);
 
   renderNavigation();
-  void buildSearchIndex();
+  void buildSearchIndex().then(() => {
+    const searchInput = document.getElementById("searchInput");
+    if (document.activeElement === searchInput) showSearchResults(searchInput.value);
+  });
 
   // Загружаем первую заметку или из URL
   if (allNotes.length > 0) {
@@ -412,7 +415,7 @@ async function renderMermaid(content, version) {
 // Построение поискового индекса
 async function buildSearchIndex() {
   searchIndex = [];
-  for (const note of allNotes) {
+  async function indexNote(note) {
     try {
       const encodedFileName = encodeURIComponent(note.file);
       const response = await fetch(`${note.path}${encodedFileName}`);
@@ -430,6 +433,10 @@ async function buildSearchIndex() {
     } catch (error) {
       console.error(`Error indexing ${note.file}:`, error);
     }
+  }
+  const batchSize = 8;
+  for (let start = 0; start < allNotes.length; start += batchSize) {
+    await Promise.all(allNotes.slice(start, start + batchSize).map(indexNote));
   }
   console.log(`Search index built: ${searchIndex.length} notes`);
 }
